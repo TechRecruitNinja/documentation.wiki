@@ -1,4 +1,6 @@
-Welcome to the trn-documentation wiki!
+Welcome users!
+
+# TechRecruit Ninja - Revolutionising the way we access and store recruitment information
 
 NOTE: *It's a work in progress*
 
