@@ -3,5 +3,5 @@ We have designed the system such a way that is to minimise the number of pages y
 **Steps:**
 
 1. Login to the system.
-![Login](https://imgur.com/abuweFi)
+![Login](https://imgur.com/abuweFi.png)
 
