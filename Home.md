@@ -1,13 +1,15 @@
-Welcome users!
+# TechRecruit Ninja - Revolutionising recruitment information
 
-# TechRecruit Ninja - Revolutionising the way we access and store recruitment information
-
-NOTE: *It's a work in progress*
+ _It's A Work In Progress_
 
 ### Table of Contents
 
 ### TechRecruit Ninja
 - [Installation](Installation)
-- Users
+- [Users](Users)
     + [Creating A New User](Creating-New-User)
     + [Updating User Credentials](Updating-User-Credentials)
+- [Candidates](Candidates)
+    + [Creating A New Candidate](Creating-New-Candidate)
+    + [Updating A Candidate](Updating-Candidate)
+    + [Deleting A Candidate](Deleting-Candidate)
