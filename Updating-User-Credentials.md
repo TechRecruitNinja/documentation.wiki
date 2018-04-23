@@ -8,3 +8,5 @@ We can simply update a user credentials using a POST request via Postman.
 4.	Replace `pass` in the URL above with a password of your choice.
 5.	Hit Send.
 6.	The server will return you an encrypted alpha-numeric password that you can now use to update it on your Database, example shown below:
+
+![Sample](https://i.imgur.com/cArmf9R.png)
